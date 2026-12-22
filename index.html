@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en" data-goc="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>H2S Cue Console: music and cues for live shows</title>
+<meta name="description" content="Press one key and the right track plays. H2S Cue Console runs the music and cues for live shows, and the whole crew sees what comes next.">
+<link rel="canonical" href="https://h2sheart2stage-netizen.github.io/cue-console/">
+<link rel="alternate" hreflang="en" href="https://h2sheart2stage-netizen.github.io/cue-console/">
+<link rel="alternate" hreflang="vi" href="https://h2sheart2stage-netizen.github.io/cue-console/vi/">
+<link rel="alternate" hreflang="x-default" href="https://h2sheart2stage-netizen.github.io/cue-console/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="H2S Cue Console: music and cues for live shows">
+<meta property="og:description" content="Press one key and the right track plays. H2S Cue Console runs the music and cues for live shows, and the whole crew sees what comes next.">
+<meta property="og:url" content="https://h2sheart2stage-netizen.github.io/cue-console/">
+<meta property="og:image" content="https://h2sheart2stage-netizen.github.io/cue-console/assets/share-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#E9E2FF">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/bricolage.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script type="module" src="assets/site.js"></script>
+</head>
+<body>
+<a class="bo-qua" href="#film">Skip to the film</a>
+<main>
+<section class="mo" id="play">
+<div class="san" id="san"></div>
+<header class="dau">
+<a class="ten" href="#play" aria-label="H2S Cue Console"><svg viewBox="0 0 200 200" aria-hidden="true"><path d="M0 0H78V40H40V160H78V200H0ZM122 0H200V200H122V160H160V40H122Z"/></svg><b>Cue Console</b></a>
+<nav>
+<button type="button" id="loa" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4Z"/><path class="song-loa" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Sound on</span></button>
+<a href="vi/" hreflang="vi" lang="vi">Tiếng Việt</a>
+<a class="viet" href="#write">Write to us</a>
+</nav>
+</header>
+<div class="loi">
+<div class="lon">
+<h1>Press one key.<br>The right track plays.</h1>
+<p class="dang-phat" aria-hidden="true"><span id="bai"></span><span id="cue"></span></p>
+<p class="an" id="nghe" aria-live="polite"></p>
+<button type="button" class="fade" id="fade">Fade out</button>
+</div>
+<div class="phu">
+<p>H2S Cue Console runs the music and cues for live shows. Every track sits on a key, and the whole crew sees what comes next.</p>
+<a class="nut" href="#film" data-phat>Watch Bít run a show</a>
+<p class="cach co-cham">Go on, tap a number.</p>
+</div>
+</div>
+<p class="cach co-phim">Go on, use your own keyboard. <span>Numbers play music, letters play effects, M marks a cue.</span></p>
+<div class="ban" id="ban" role="group" aria-label="Playable keyboard"></div>
+</section>
+<section class="khoi tim" id="film">
+<h2>Ten seconds to showtime.</h2>
+<p>Everyone on the headset needs something. Bít needs one key. 37 seconds, sound on.</p>
+<div class="khung-phim">
+<img class="bit-dung" src="assets/bit-dance.webp" width="640" height="680" alt="" loading="lazy">
+<video id="phim" src="assets/film-en.mp4" poster="assets/film-en.webp" width="1920" height="1080" preload="none" playsinline></video>
+<button type="button" id="phat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg><span>Play the film</span></button>
+</div>
+</section>
+<section class="khoi vang" id="sets">
+<div class="chu">
+<h2>Every track gets a key and a color.</h2>
+<p>Lay your tracks out on 35 keys and pick from ten colors. You spot the awards music at a glance and play it with one press. For bigger shows, numbered slots go up to #1000.</p>
+</div>
+<img class="man" src="assets/sets-en.webp" width="2400" height="1350" alt="The Sets board: a grid of colored tiles, one track on each key, with the opening track playing." loading="lazy">
+</section>
+<section class="khoi troi" id="crew">
+<h2>The whole crew sees the same next cue.</h2>
+<div class="hai-man">
+<video class="tivi" src="assets/stage-en.mp4" poster="assets/stage-en.webp" width="1920" height="1080" muted loop playsinline preload="none" aria-label="Stage View on a large screen: the next cue is MC enters, in 2.6 seconds, above a timeline for each crew position."></video>
+<video class="dien-thoai" src="assets/phone-en.mp4" poster="assets/phone-en.webp" width="1300" height="601" muted loop playsinline preload="none" aria-label="The same view on a phone."></video>
+</div>
+<div class="ghi-chu">
+<p>Put Stage View on a screen by the stage. Everyone else scans a QR code and gets the same view on their phone, filtered to their own job: lights, LED, sound, confetti, MC.</p>
+<p class="den" data-chay><span aria-hidden="true"><i></i><i></i><i></i></span>Red at three seconds, yellow at two, green the moment the cue hits.</p>
+<p>It all runs on your own Wi-Fi. No internet needed.</p>
+</div>
+</section>
+<section class="khoi la" id="loop">
+<div class="chu">
+<h2>The speech runs long. <br>The music doesn’t run out.</h2>
+<p>Select part of a track and Smart Loop finds a join that lands on the beat. Listen to the seam, then save it as a track of its own.</p>
+</div>
+<div class="song-nhac" data-chay>
+<img src="assets/loop-en.webp" width="2400" height="1395" alt="The track editor with a 16-second Smart Loop selected on the waveform." loading="lazy">
+<i aria-hidden="true"></i>
+</div>
+</section>
+<div class="hang-phim">
+<section class="khoi cam cao" id="reaper">
+<div><h2>REAPER follows along.</h2><p>REAPER on a second computer jumps to the same song at the same second, muted, so its operator can read the cues as they come. Change a cue in H2S and it shows up there about a second later.</p></div>
+<img src="assets/reaper.webp" width="1400" height="1359" alt="REAPER playing in step with H2S Cue Console." loading="lazy">
+</section>
+<section class="khoi hong" id="video">
+<div><h2>Drop a video in, keep the sound.</h2><p>A client sends an MP4 at the last minute. Drop it on the board and it plays like any other track.</p></div>
+<div class="ro" aria-hidden="true"><b>MP4</b><b>MOV</b><b>M4V</b></div>
+</section>
+<section class="khoi duong" id="pack">
+<div><h2>Pack the show to go.</h2><p>One file carries every track, cue and color. Open it on the backup Mac, have a listen, and you’re set.</p></div>
+<div class="goi" aria-hidden="true"><p><i style="--mau:#7ED1FD"></i><i style="--mau:#FB2723"></i><i style="--mau:#9DA2A9"></i><i style="--mau:#D789FC"></i><i style="--mau:#1589FA"></i><i style="--mau:#D789FC"></i><i style="--mau:#F6BD22"></i><i style="--mau:#F6BD22"></i><i style="--mau:#2CF6D5"></i><i style="--mau:#1DBB5A"></i><i style="--mau:#1589FA"></i><i style="--mau:#1589FA"></i><i style="--mau:#EE1BAB"></i><i style="--mau:#9DA2A9"></i><i style="--mau:#2CF6D5"></i><i style="--mau:#F27E19"></i><i style="--mau:#EE1BAB"></i><i style="--mau:#FB2723"></i><i style="--mau:#F6BD22"></i><i style="--mau:#7ED1FD"></i><i style="--mau:#1DBB5A"></i><i style="--mau:#F27E19"></i></p><b>gala.h2spak</b></div>
+</section>
+</div>
+<section class="khoi den" id="bit">
+<div class="chu">
+<h2>Bít lives on the opening screen.</h2>
+<div>
+<p>He stops the moment you open a project or play a track, so the show has the Mac to itself.</p>
+<div class="ba-nut"><button type="button" data-khuc-ten="choc" aria-pressed="false">Poke him</button><button type="button" data-khuc-ten="nhac" aria-pressed="false">Pick him up</button><button type="button" data-khuc-ten="ngu" aria-pressed="false">Leave him alone</button></div>
+</div>
+</div>
+<video id="chop" src="assets/bit.mp4" poster="assets/bit.webp" width="1440" height="720" muted playsinline preload="none" aria-label="Bít on the opening screen of H2S Cue Console" data-khuc='{"yen": [0, 5.0], "choc": [5.0, 10.9], "nhac": [10.9, 21.7], "ngu": [21.7, 33.7]}'></video>
+</section>
+<section class="khoi" id="write">
+<h2>Enough for the job you do.</h2>
+<p class="to">Tell us what kind of shows you run. We write back in English or Vietnamese.</p>
+<p class="thu"><a class="nut" href="mailto:h2s.heart2stage@gmail.com?subject=H2S%20Cue%20Console">h2s.heart2stage@gmail.com</a><button type="button" data-chep="h2s.heart2stage@gmail.com">Copy the address</button></p>
+<p class="nho">Runs on Macs with an Apple chip and macOS 12 or later. The menus are in Vietnamese today; your track names, cues and notes can be in any language.</p>
+<img class="bit-cuoi" src="assets/bit-cool.webp" width="900" height="932" alt="" loading="lazy">
+</section>
+</main>
+<footer>
+<p>H2S Heart to Stage, Ho Chi Minh City</p>
+<p><a href="https://h2sheart2stage-netizen.github.io/dich-vu/en/">3D and event visuals</a><a href="https://www.behance.net/hungtran13">Saigon Sidewalk, our creative studio</a></p>
+</footer>
+</body>
+</html>
